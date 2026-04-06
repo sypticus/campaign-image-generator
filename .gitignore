@@ -1,0 +1,29 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env          # real secrets — never commit
+# .env.example is intentionally committed (dummy values only)
+.venv
+venv/
+env/
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Build output ──────────────────────────────────────────────────────────────
+frontend/dist/
+
+# ── Runtime data ──────────────────────────────────────────────────────────────
+backend/briefs.json
+backend/products.json
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+shared/*

@@ -1,0 +1,7 @@
+flask
+pytest
+flask-cors
+gunicorn
+gevent
+pydantic
+openai

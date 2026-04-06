@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Summer Launch — APAC",
+    "product_ids": [
+      "wireless_noise_cancelling_headphones",
+      "portable_bluetooth_speaker"
+    ],
+    "target_region_market": "Asia Pacific",
+    "target_audience": "18-35 year old urban professionals",
+    "campaign_message": "Stay ahead this summer with cutting-edge tech that moves with you."
+  },
+  {
+    "name": "Back to Work — EMEA",
+    "product_ids": ["ergonomic_laptop_stand", "usb_c_hub_7_in_1"],
+    "target_region_market": "Europe, Middle East & Africa",
+    "target_audience": "Remote and hybrid workers aged 25-45",
+    "campaign_message": "Upgrade your workspace. Work smarter, wherever you are."
+  }
+]
